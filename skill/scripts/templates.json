@@ -1,0 +1,118 @@
+{
+  "deep-dive": {
+    "name": "Full Website Teardown",
+    "purpose": "Complete first-pass research of a target website.",
+    "required": ["target_url"],
+    "checklist": ["Source every important fact", "Separate Fact/Inference/Hypothesis/Action", "Map demand, traffic, page structure, business model, trust, and risk", "Include non-copyable parts and 7-30 day experiments"],
+    "sections": [
+      "One-sentence conclusion",
+      "Fact checklist with sources",
+      "5W2H",
+      "Demand analysis",
+      "Page structure",
+      "Traffic structure",
+      "Business model",
+      "Risks and non-copyable parts",
+      "Replicable SOP",
+      "Final experiments and tables"
+    ]
+  },
+  "lcme-one-page": {
+    "name": "Concise Article-Style Teardown",
+    "purpose": "Short article draft using conclusion, evidence, and replicability.",
+    "required": ["target_url", "site_name"],
+    "checklist": ["Write conclusion before evidence", "Mark public signals as fact/inference/unconfirmed", "Explain replicability without copying protected expression", "End with a hard one-sentence judgment"],
+    "sections": ["Title", "Lead conclusion", "Public signal table", "5W2H", "Site structure", "Traffic judgment", "Problem solved", "Monetization", "Growth loop", "Trust and risk", "Builder lessons", "Replication checklist"]
+  },
+  "quick-screen": {
+    "name": "30-Minute Site Screening",
+    "purpose": "Decide whether a site deserves deeper research.",
+    "required": ["target_url"],
+    "checklist": ["Check homepage, pricing/signup, sitemap/page count, domain/date clue, traffic/keyword/platform signal, and trust/legal/support signal", "Return deep-dive/watch/skip", "List red flags", "Name next 5 facts or 3 experiments"],
+    "sections": ["Verdict", "Demand reality", "Traffic reality", "Business reality", "Evidence checks", "Red flags", "Next steps"]
+  },
+  "seo-pseo": {
+    "name": "SEO and Programmatic Page Analysis",
+    "purpose": "Analyze SEO, long-tail, multilingual, and programmatic page growth.",
+    "required": ["target_url"],
+    "checklist": ["Sample sitemap or URL patterns", "Inspect titles/H1/H2/FAQ/internal links", "Classify keyword intent", "Separate real-demand pages from thin pages", "Flag AI sameness and scraping/copyright risks"],
+    "sections": ["SEO judgment", "Page asset inventory", "Keyword intent layers", "Page template reverse engineering", "pSEO opportunities", "Risks", "Action list"]
+  },
+  "cold-start": {
+    "name": "Cold Start and Acquisition Path",
+    "purpose": "Analyze how a new site got first traffic.",
+    "required": ["target_url"],
+    "checklist": ["Identify first traffic engine", "Describe user behavior before discovery", "Map propagation and conversion chains", "Separate likely evidence from hypotheses", "Give day/week/month replication plan"],
+    "sections": ["First traffic engine", "User original behavior", "Propagation chain", "Conversion chain", "Replication plan", "Cold-start principle"]
+  },
+  "imitation-guide": {
+    "name": "Legal Product and Page Learning",
+    "purpose": "Learn structure without copying protected expression.",
+    "required": ["target_url", "my_product_direction"],
+    "checklist": ["Do not copy brand/copy/assets/code", "Extract persuasion order and information architecture", "Rewrite for the user's product", "Include localization and sensitivity checks", "Verify it reads like an independent product"],
+    "sections": ["Persuasion order", "Borrowable structure", "Non-copyable content", "Rewrite for my product", "Localization fit", "Reverse check"]
+  },
+  "localization-replication": {
+    "name": "Cross-Market Replication",
+    "purpose": "Adapt a growth mechanism to a new country, language, group, or industry.",
+    "required": ["target_url", "target_market", "my_product_direction"],
+    "checklist": ["Label facts/inferences/hypotheses", "Separate universal mechanism from local variables", "Avoid demographic or cultural stereotypes", "Include local keywords, channels, pricing, trust, compliance, and 7-day validation"],
+    "sections": ["Facts/inferences/hypotheses", "Universal mechanism vs local variables", "Persona matrix", "Demand rewrite", "Page and copy localization", "Channel localization", "Pricing and payment", "Trust and compliance", "MVP adaptation", "7-day validation", "Evidence table"]
+  },
+  "business-pricing": {
+    "name": "Business Model and Pricing",
+    "purpose": "Judge monetization and pricing feasibility.",
+    "required": ["target_url"],
+    "checklist": ["Define what users actually buy", "Map free/paid boundaries", "Estimate cost pressures as hypotheses", "Check whether growth can monetize", "Design first paid experiment"],
+    "sections": ["What it sells", "Pricing structure", "Payment reason", "Cost structure", "Growth and revenue fit", "Builder implications"]
+  },
+  "competitor-compare": {
+    "name": "Competitive Opportunity Map",
+    "purpose": "Compare 3-5 competitors and find a wedge.",
+    "required": ["competitor_urls"],
+    "checklist": ["Compare 3-5 competitors on the same dimensions", "Find underserved users/scenes/price bands/regions", "Avoid direct competition", "Output first wedge and 90-day roadmap"],
+    "sections": ["Comparison table", "Market gaps", "Avoid direct competition", "Entry plan", "Conclusion and 90-day roadmap"]
+  },
+  "risk-audit": {
+    "name": "Risk Audit",
+    "purpose": "Find legal, platform, SEO, product, trust, and replication risks.",
+    "required": ["target_url"],
+    "checklist": ["Review copyright, likeness, trademark, ToS, scraping, privacy, payment, tax, minors, medical, finance, education, employment, ad law, consumer protection, cross-border data, content moderation, and industry qualifications", "Review SEO/product/brand/trust risks", "State safer alternatives and professional-review needs"],
+    "sections": ["Risk rating", "Legal and platform risks", "SEO risks", "Product risks", "Brand and trust risks", "Replication risks"]
+  },
+  "build-plan": {
+    "name": "From Teardown to Site Plan",
+    "purpose": "Convert research into a 30-day MVP/site plan.",
+    "required": ["case_summary", "my_product_direction"],
+    "checklist": ["Identify non-copyable parts", "List pages and feature priority", "Name data/source needs", "Plan first keyword/content batch", "Choose implementation option", "Define analytics events, launch checklist, 7-day validation, 30-day plan, and stop conditions"],
+    "sections": ["Non-copyable parts", "Learnable mechanisms", "Localized rewrites", "MVP", "Page list", "Feature priority", "Data and source needs", "Content production plan", "First SEO pages", "Implementation option", "Analytics events", "Launch acceptance checklist", "7-day validation", "30-day plan", "Metrics", "Stop conditions"]
+  },
+  "copyability-score": {
+    "name": "Copyability Score",
+    "purpose": "Score whether a case is worth imitating.",
+    "required": ["target_url", "resource_constraints"],
+    "checklist": ["Score demand, traffic, business, replication, and localization from 0-3", "Apply explicit risk deductions", "Decide whether to run a 7-day MVP", "Name smallest imitable action and largest non-copyable factor"],
+    "sections": ["Demand score", "Traffic score", "Business score", "Replication score", "Localization score", "Risk deductions", "Final decision"]
+  },
+  "obsidian-card": {
+    "name": "Obsidian Case Card",
+    "purpose": "Convert research into an Obsidian Markdown case card.",
+    "required": ["research_notes"],
+    "checklist": ["Create Markdown frontmatter", "Separate facts, inferences, demand, traffic, pages, business, risk, actions", "Add related Obsidian links", "Keep claims source-aware"],
+    "sections": ["Frontmatter", "One-sentence conclusion", "Facts", "Inferences", "Demand", "Traffic", "Page structure", "Business model", "Risk", "Replicable actions", "Next experiment", "Related links"]
+  },
+  "market-priority": {
+    "name": "Multi-Market Priority Matrix",
+    "purpose": "Choose which market to enter first.",
+    "required": ["target_url", "candidate_markets"],
+    "checklist": ["Score each market 0-3 on demand, search, reachability, culture, compliance, payment, competition, and cost", "Choose first/second/no-go markets", "List evidence gaps"],
+    "sections": ["Market scoring table", "Priority conclusion", "Why", "Entry strategy", "Evidence gaps"]
+  },
+  "localized-keywords": {
+    "name": "Local Keywords and Cultural Language Collection",
+    "purpose": "Collect local search language and cultural constraints.",
+    "required": ["product_direction", "target_market"],
+    "checklist": ["Collect local user-language hypotheses", "Build local keyword matrix", "Flag cultural/subcultural language and sensitive expressions", "Suggest page rewrites", "Give validation actions"],
+    "sections": ["User language hypotheses", "Keyword matrix", "Cultural and subcultural language", "Sensitivity checks", "Page rewrite ideas", "Validation actions"]
+  }
+}

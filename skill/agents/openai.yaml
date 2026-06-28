@@ -1,0 +1,4 @@
+interface:
+  display_name: "Web Research Skill"
+  short_description: "Website analysis and market research reports"
+  default_prompt: "Use $web-research-skill to research a target website with Fact/Inference/Hypothesis/Action labels, dated sources, evidence strength, and non-copying safety boundaries."
